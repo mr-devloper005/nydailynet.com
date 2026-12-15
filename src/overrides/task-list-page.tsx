@@ -35,8 +35,6 @@ export async function TaskListPageOverride(_: { task: TaskKey; category?: string
               <p className="text-center text-[10px] font-semibold uppercase tracking-[0.28em] text-[#6b6560]">{String((post.content as { category?: string })?.category || 'Update')}</p>
               <h2 className="mx-auto mt-4 max-w-4xl text-center text-2xl font-bold uppercase leading-tight tracking-tight sm:text-3xl">{post.title}</h2>
               <div className="mt-5 flex flex-wrap items-center justify-center gap-3 text-[11px] font-medium uppercase tracking-[0.14em] text-[#5c5650]">
-                <span>{new Date(post.publishedAt || Date.now()).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
-                <span>·</span>
                 <span>by {post.authorName || 'Editorial Desk'}</span>
               </div>
               <p className="mx-auto mt-8 max-w-3xl text-center text-base leading-relaxed text-[#3d3a36]">{excerpt(post.summary)}</p>
